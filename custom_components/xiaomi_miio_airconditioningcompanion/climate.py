@@ -9,7 +9,6 @@ from datetime import timedelta
 import enum
 from functools import partial
 import logging
-import time
 
 from homeassistant.components.climate import PLATFORM_SCHEMA, ClimateEntity
 from homeassistant.components.climate.const import (
@@ -586,7 +585,7 @@ class XiaomiAirConditioningCompanion(ClimateEntity):
         first_command = True
         for _ in range(repeat):
             if not first_command:
-                time.sleep(delay)
+                await asyncio.sleep(delay)
 
             if command.startswith("01"):
                 await self._try_command(
