@@ -80,7 +80,7 @@ Capture an infrared command.
 
 | Service data attribute    | Optional | Description                                                          |
 |---------------------------|----------|----------------------------------------------------------------------|
-| `entity_id`               |       no | Only act on a specific Xiaomi miIO fan entity.                       |
+| `entity_id`               |      yes | Target specific climate entities. Omit to target all AC Companions.  |
 | `slot`                    |      yes | Storage slot. Defaults to slot ID 30.                                |
 | `timeout`                 |      yes | Capturing timeout. Defaults to 10 seconds.                           |
 
@@ -90,5 +90,5 @@ Send captured infrared command or device configuration.
 
 | Service data attribute    | Optional | Description                                                          |
 |---------------------------|----------|----------------------------------------------------------------------|
-| `entity_id`               |       no | Only act on a specific Xiaomi miIO fan entity.                       |
+| `entity_id`               |      yes | Target specific climate entities. Omit to target all AC Companions.  |
 | `command`                 |       no | Infrared command. Must start with `FE` or `01`.                      |
